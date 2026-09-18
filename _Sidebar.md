@@ -1,27 +1,43 @@
 ## Plix Wiki
 
 ### Start here
-- [[Home|Learning Hub]]
-- [[Getting-Started|Getting Started]]
-- [[Installation|Installation]]
-- [[Language-Basics|Language Basics]]
+- [[Home|Wiki Home]]
+- [[EN-Home|English Learning Hub]]
+- [[FA-Home|مرکز یادگیری فارسی]]
 
-### Language
-- [[Language-Reference|Language Reference]]
-- [[Types-and-Ownership|Types and Ownership]]
-- [[Structs-Traits-and-Methods|Structs, Traits, and Methods]]
-- [[Modules-and-Projects|Modules and Projects]]
-- [[Standard-Library|Standard Library]]
-- [[Error-Guide|Error Guide]]
+### English
+- [[EN-Getting-Started|Getting Started]]
+- [[EN-Installation|Installation]]
+- [[EN-Language-Reference|Language Reference]]
+- [[EN-Types-and-Ownership|Types and Ownership]]
+- [[EN-Structs-Traits-and-Methods|Structs and Traits]]
+- [[EN-Modules-and-Projects|Modules and Projects]]
+- [[EN-Standard-Library|Standard Library]]
+- [[EN-Error-Guide|Error Guide]]
+- [[EN-Runtime-Model|Runtime Model]]
+- [[EN-Architecture|Architecture]]
+- [[EN-Compiler-Development|Compiler Development]]
+- [[EN-Testing-and-Tooling|Testing and Tooling]]
+- [[EN-Cookbook|Cookbook]]
+- [[EN-Python-FFI|Python FFI]]
+- [[EN-FAQ|FAQ]]
+- [[EN-Contributing|Contributing]]
 
-### Internals
-- [[Runtime-Model|Runtime Model]]
-- [[Architecture|Architecture]]
-- [[Compiler-Development|Compiler Development]]
-- [[Testing-and-Tooling|Testing and Tooling]]
+### فارسی
+- [[FA-Getting-Started|شروع کار]]
+- [[FA-Installation|نصب]]
+- [[FA-مبانی-زبان|مبانی زبان]]
+- [[FA-مرجع-زبان|مرجع زبان]]
+- [[FA-نوع-ها-و-مالکیت|نوع‌ها و مالکیت]]
+- [[FA-ساختارها-و-Traitها|ساختارها و Traitها]]
+- [[FA-ماژول-ها-و-پروژه-ها|ماژول‌ها و پروژه‌ها]]
+- [[FA-کتابخانه-استاندارد|کتابخانه استاندارد]]
+- [[FA-راهنمای-خطا|راهنمای خطا]]
+- [[FA-معماری|معماری]]
+- [[FA-توسعه-کامپایلر|توسعه کامپایلر]]
+- [[FA-تست-و-ابزارها|تست و ابزارها]]
+- [[FA-راهنمای-کاربردی|راهنمای کاربردی]]
+- [[FA-پرسش-های-متداول|پرسش‌های متداول]]
 
-### Practical
-- [[Cookbook|Cookbook]]
-- [[Python-FFI|Python FFI]]
-- [[FAQ|FAQ]]
-- [[Contributing-to-the-Wiki|Contributing]]
+### Project
+- [[EN-Contributing|Contributing to the Wiki]]
