@@ -1,71 +1,26 @@
-# Plix
+# Learn Plix | یادگیری Plix
 
-Plix is a small, fast, gradually typed programming language implemented in Rust. It provides both an interpreter for quick iteration and a native compiler powered by [Cranelift](https://cranelift.dev/).
+Welcome to the Plix learning wiki. This guide is written as a practical path from the first program to the language's type, ownership, tooling, and runtime model.
 
-The current development release is **v0.10.1**. Plix source files use the `.px` extension.
+به ویکی آموزشی Plix خوش آمدید. این راهنما مسیری عملی از اولین برنامه تا سیستم نوع‌ها، مالکیت، ابزارها و مدل اجرای زبان ارائه می‌کند.
 
-## What Plix provides
+## Learning path | مسیر یادگیری
 
-- **Gradual typing:** type annotations are optional, while the checker reports provable type mismatches.
-- **Two execution paths:** run programs with the interpreter or compile them to native executables.
-- **Ownership and borrowing:** use `own`, `&`, and `&mut` where static ownership and borrowing checks are needed.
-- **Data-oriented object features:** define `struct`, `impl`, and `trait` without class-style data inheritance.
-- **Modern language features:** functions, closures, arrays, objects, pattern matching, loops, modules, string interpolation, slicing, and errors.
-- **Optional Python FFI:** access CPython libraries from Plix when the FFI requirements are installed.
+1. [Getting Started | شروع کار](Getting-Started) — install Plix and run a first program.
+2. [Language Basics | مبانی زبان](Language-Basics) — values, functions, control flow, arrays, objects, and interpolation.
+3. [Types and Ownership | نوع‌ها و مالکیت](Types-and-Ownership) — gradual typing, `own`, `&`, and `&mut`.
+4. [Structs, Traits, and Methods | ساختارها و traitها](Structs-Traits-and-Methods) — data-oriented abstraction with `struct`, `impl`, and `trait`.
+5. [Modules and Projects | ماژول‌ها و پروژه‌ها](Modules-and-Projects) — organize code with `plix.toml`.
+6. [Testing and Tooling | تست و ابزارها](Testing-and-Tooling) — check, test, format, lint, and compare execution modes.
+7. [Python FFI | اتصال به Python](Python-FFI) — optional CPython integration.
 
-## Quick example
+## A note on the documentation | درباره مستندات
 
-```plix
-func fib(n: int) -> int {
-    if (n <= 1) { return n; }
-    return fib(n - 1) + fib(n - 2);
-}
+The examples use the current development line, **v0.10.1**. The language is still stabilizing before v1.0.0, so consult the repository changelog when relying on a newer feature.
 
-say("fib(20) = ${fib(20)}");
-```
+مثال‌ها بر اساس خط توسعه فعلی، یعنی **v0.10.1**، نوشته شده‌اند. زبان هنوز پیش از نسخه 1.0.0 در حال تثبیت است؛ برای قابلیت‌های جدیدتر، changelog مخزن را بررسی کنید.
 
-Save the program as `app.px` and run it with:
-
-```sh
-plix run app.px
-```
-
-To compile a native executable:
-
-```sh
-plix build app.px -o app
-./app
-```
-
-## Main commands
-
-| Command | Description |
-| --- | --- |
-| `plix run <file.px>` | Interpret a program. |
-| `plix build <file.px> -o <file>` | Compile a native executable. |
-| `plix exec <file.px>` | Compile and run natively. |
-| `plix check <file.px>` | Parse, type-check, and ownership-check. |
-| `plix test` | Run Plix test suites. |
-| `plix fmt` | Format Plix source. |
-| `plix lint` | Run built-in lint diagnostics. |
-| `plix repl` | Start the interactive shell. |
-
-## Build from source
-
-Plix requires a current stable Rust toolchain and a host C linker for native executables:
-
-```sh
-cargo build --release --locked
-./target/release/plix --version
-```
-
-## Learn more
-
-- [Main repository](https://github.com/plixlang/plix)
-- [Documentation in the repository](https://github.com/plixlang/plix/tree/main/docs)
+- [Repository](https://github.com/plixlang/plix)
 - [Grammar reference](https://github.com/plixlang/plix/blob/main/docs/grammar.md)
 - [Standard library](https://github.com/plixlang/plix/blob/main/docs/stdlib.md)
 - [Installation guide](https://github.com/plixlang/plix/blob/main/docs/install.md)
-- [Roadmap to v1.0.0](https://github.com/plixlang/plix/blob/main/plix_roadmap_1_0_0.md)
-
-Plix is released under the [MIT License](https://github.com/plixlang/plix/blob/main/LICENSE).
