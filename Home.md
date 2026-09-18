@@ -5,16 +5,16 @@ Welcome to the official learning and reference hub for Plix.
 ## Choose a language
 
 ### English
-Start with [[EN-Home|English Learning Hub]].
+Start with [English Learning Hub](EN-Home).
 
 ### فارسی
-از [[FA-Home|مرکز یادگیری فارسی]] شروع کنید.
+از [مرکز یادگیری فارسی](FA-Home) شروع کنید.
 
 ## Quick links
 
-- [[EN-Installation|Installation]]
-- [[EN-Language-Reference|Language Reference]]
-- [[EN-Architecture|Architecture]]
-- [[EN-FAQ|FAQ]]
-- [[FA-Installation|راهنمای نصب فارسی]]
-- [[FA-مرجع-زبان|مرجع زبان فارسی]]
+- [Installation](EN-Installation)
+- [Language Reference](EN-Language-Reference)
+- [Architecture](EN-Architecture)
+- [FAQ](EN-FAQ)
+- [راهنمای نصب فارسی](FA-Installation)
+- [مرجع زبان فارسی](FA-مرجع-زبان)

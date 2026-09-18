@@ -2,13 +2,13 @@
 
 A structured path for learning Plix, from installation to compiler internals.
 
-1. [[EN-Getting-Started|Getting Started]]
-2. [[EN-Language-Reference|Language Reference]]
-3. [[EN-Types-and-Ownership|Types and Ownership]]
-4. [[EN-Structs-Traits-and-Methods|Structs, Traits, and Methods]]
-5. [[EN-Modules-and-Projects|Modules and Projects]]
-6. [[EN-Testing-and-Tooling|Testing and Tooling]]
-7. [[EN-Architecture|Architecture]]
-8. [[EN-Cookbook|Cookbook]]
+1. [Getting Started](EN-Getting-Started)
+2. [Language Reference](EN-Language-Reference)
+3. [Types and Ownership](EN-Types-and-Ownership)
+4. [Structs, Traits, and Methods](EN-Structs-Traits-and-Methods)
+5. [Modules and Projects](EN-Modules-and-Projects)
+6. [Testing and Tooling](EN-Testing-and-Tooling)
+7. [Architecture](EN-Architecture)
+8. [Cookbook](EN-Cookbook)
 
 > These pages target Plix v0.10.1 and may change before v1.0.0.

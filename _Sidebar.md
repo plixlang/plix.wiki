@@ -1,43 +1,43 @@
 ## Plix Wiki
 
 ### Start here
-- [[Home|Wiki Home]]
-- [[EN-Home|English Learning Hub]]
-- [[FA-Home|مرکز یادگیری فارسی]]
+- [Wiki Home](Home)
+- [English Learning Hub](EN-Home)
+- [مرکز یادگیری فارسی](FA-Home)
 
 ### English
-- [[EN-Getting-Started|Getting Started]]
-- [[EN-Installation|Installation]]
-- [[EN-Language-Reference|Language Reference]]
-- [[EN-Types-and-Ownership|Types and Ownership]]
-- [[EN-Structs-Traits-and-Methods|Structs and Traits]]
-- [[EN-Modules-and-Projects|Modules and Projects]]
-- [[EN-Standard-Library|Standard Library]]
-- [[EN-Error-Guide|Error Guide]]
-- [[EN-Runtime-Model|Runtime Model]]
-- [[EN-Architecture|Architecture]]
-- [[EN-Compiler-Development|Compiler Development]]
-- [[EN-Testing-and-Tooling|Testing and Tooling]]
-- [[EN-Cookbook|Cookbook]]
-- [[EN-Python-FFI|Python FFI]]
-- [[EN-FAQ|FAQ]]
-- [[EN-Contributing|Contributing]]
+- [Getting Started](EN-Getting-Started)
+- [Installation](EN-Installation)
+- [Language Reference](EN-Language-Reference)
+- [Types and Ownership](EN-Types-and-Ownership)
+- [Structs and Traits](EN-Structs-Traits-and-Methods)
+- [Modules and Projects](EN-Modules-and-Projects)
+- [Standard Library](EN-Standard-Library)
+- [Error Guide](EN-Error-Guide)
+- [Runtime Model](EN-Runtime-Model)
+- [Architecture](EN-Architecture)
+- [Compiler Development](EN-Compiler-Development)
+- [Testing and Tooling](EN-Testing-and-Tooling)
+- [Cookbook](EN-Cookbook)
+- [Python FFI](EN-Python-FFI)
+- [FAQ](EN-FAQ)
+- [Contributing](EN-Contributing)
 
 ### فارسی
-- [[FA-Getting-Started|شروع کار]]
-- [[FA-Installation|نصب]]
-- [[FA-مبانی-زبان|مبانی زبان]]
-- [[FA-مرجع-زبان|مرجع زبان]]
-- [[FA-نوع-ها-و-مالکیت|نوع‌ها و مالکیت]]
-- [[FA-ساختارها-و-Traitها|ساختارها و Traitها]]
-- [[FA-ماژول-ها-و-پروژه-ها|ماژول‌ها و پروژه‌ها]]
-- [[FA-کتابخانه-استاندارد|کتابخانه استاندارد]]
-- [[FA-راهنمای-خطا|راهنمای خطا]]
-- [[FA-معماری|معماری]]
-- [[FA-توسعه-کامپایلر|توسعه کامپایلر]]
-- [[FA-تست-و-ابزارها|تست و ابزارها]]
-- [[FA-راهنمای-کاربردی|راهنمای کاربردی]]
-- [[FA-پرسش-های-متداول|پرسش‌های متداول]]
+- [شروع کار](FA-Getting-Started)
+- [نصب](FA-Installation)
+- [مبانی زبان](FA-مبانی-زبان)
+- [مرجع زبان](FA-مرجع-زبان)
+- [نوع‌ها و مالکیت](FA-نوع-ها-و-مالکیت)
+- [ساختارها و Traitها](FA-ساختارها-و-Traitها)
+- [ماژول‌ها و پروژه‌ها](FA-ماژول-ها-و-پروژه-ها)
+- [کتابخانه استاندارد](FA-کتابخانه-استاندارد)
+- [راهنمای خطا](FA-راهنمای-خطا)
+- [معماری](FA-معماری)
+- [توسعه کامپایلر](FA-توسعه-کامپایلر)
+- [تست و ابزارها](FA-تست-و-ابزارها)
+- [راهنمای کاربردی](FA-راهنمای-کاربردی)
+- [پرسش‌های متداول](FA-پرسش-های-متداول)
 
 ### Project
-- [[EN-Contributing|Contributing to the Wiki]]
+- [Contributing to the Wiki](EN-Contributing)
