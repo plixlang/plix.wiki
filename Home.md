@@ -1,26 +1,33 @@
-# Learn Plix | یادگیری Plix
+# Plix Learning Hub | مرکز یادگیری Plix
 
-Welcome to the Plix learning wiki. This guide is written as a practical path from the first program to the language's type, ownership, tooling, and runtime model.
+Plix is a small, fast, gradually typed programming language implemented in Rust. It combines a readable interpreter with a native compiler built on Cranelift. This wiki is a progressive guide: each page introduces one idea, shows a runnable example, and points to the deeper reference in the repository.
 
-به ویکی آموزشی Plix خوش آمدید. این راهنما مسیری عملی از اولین برنامه تا سیستم نوع‌ها، مالکیت، ابزارها و مدل اجرای زبان ارائه می‌کند.
+Plix یک زبان برنامه‌نویسی کوچک، سریع و دارای typing تدریجی است که با Rust پیاده‌سازی شده. این ویکی از مفاهیم پایه شروع می‌کند و تا مدل اجرای native، مالکیت، تست و FFI پیش می‌رود.
 
-## Learning path | مسیر یادگیری
+## Recommended order | ترتیب پیشنهادی
 
-1. [Getting Started | شروع کار](Getting-Started) — install Plix and run a first program.
-2. [Language Basics | مبانی زبان](Language-Basics) — values, functions, control flow, arrays, objects, and interpolation.
-3. [Types and Ownership | نوع‌ها و مالکیت](Types-and-Ownership) — gradual typing, `own`, `&`, and `&mut`.
-4. [Structs, Traits, and Methods | ساختارها و traitها](Structs-Traits-and-Methods) — data-oriented abstraction with `struct`, `impl`, and `trait`.
-5. [Modules and Projects | ماژول‌ها و پروژه‌ها](Modules-and-Projects) — organize code with `plix.toml`.
-6. [Testing and Tooling | تست و ابزارها](Testing-and-Tooling) — check, test, format, lint, and compare execution modes.
-7. [Python FFI | اتصال به Python](Python-FFI) — optional CPython integration.
+1. [Getting Started](Getting-Started) — نصب، اجرای CLI و اولین برنامه
+2. [Language Basics](Language-Basics) — syntax، مقدارها، تابع و کنترل جریان
+3. [Types and Ownership](Types-and-Ownership) — قراردادهای نوع و مدیریت حافظه
+4. [Structs, Traits, and Methods](Structs-Traits-and-Methods) — طراحی داده و رفتار
+5. [Modules and Projects](Modules-and-Projects) — سازمان‌دهی پروژه
+6. [Testing and Tooling](Testing-and-Tooling) — workflow توسعه و کیفیت
+7. [Python FFI](Python-FFI) — استفاده اختیاری از Python
+8. [Runtime Model](Runtime-Model) — تفاوت interpreter و native
+9. [Cookbook](Cookbook) — الگوهای کوچک و کاربردی
 
-## A note on the documentation | درباره مستندات
+## How to read these pages | روش مطالعه
 
-The examples use the current development line, **v0.10.1**. The language is still stabilizing before v1.0.0, so consult the repository changelog when relying on a newer feature.
+Run examples with the interpreter first, then validate them with `plix check`. Once the behavior is clear, compile them with `plix build` and compare the result. This workflow mirrors the project's own parity testing.
 
-مثال‌ها بر اساس خط توسعه فعلی، یعنی **v0.10.1**، نوشته شده‌اند. زبان هنوز پیش از نسخه 1.0.0 در حال تثبیت است؛ برای قابلیت‌های جدیدتر، changelog مخزن را بررسی کنید.
+ابتدا مثال‌ها را با interpreter اجرا کنید، سپس با `plix check` بررسی کنید و در پایان با `plix build` خروجی native بگیرید. خطاها را بخوانید و به جای حذف annotation یا ownership rule، علت طراحی آن را پیدا کنید.
 
-- [Repository](https://github.com/plixlang/plix)
+## Project status | وضعیت پروژه
+
+The current development release is **v0.10.1**. The project is stabilizing its public API and native ABI on the road to v1.0.0. Check the main repository's changelog for changes between releases.
+
+- [Source repository](https://github.com/plixlang/plix)
 - [Grammar reference](https://github.com/plixlang/plix/blob/main/docs/grammar.md)
 - [Standard library](https://github.com/plixlang/plix/blob/main/docs/stdlib.md)
-- [Installation guide](https://github.com/plixlang/plix/blob/main/docs/install.md)
+- [Installation](https://github.com/plixlang/plix/blob/main/docs/install.md)
+- [Security model](https://github.com/plixlang/plix/blob/main/docs/security.md)
