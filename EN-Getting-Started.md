@@ -47,3 +47,7 @@ plix build hello.px -o hello
 ```
 
 `plix run` برای iteration سریع و خطاهای خوانا مناسب است؛ `plix build` خروجی اجرایی native تولید می‌کند.
+
+---
+
+**Learning path:** [← Learning Hub](EN-Home) · [Installation →](EN-Installation)

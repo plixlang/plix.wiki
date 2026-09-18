@@ -15,3 +15,7 @@ Exported `plix_*` symbols, calling conventions, and value representation are tra
 ## Quality gates
 
 Use the repository commands in `CONTRIBUTING.md`, including Rust checks, the release test battery, negative programs, and deterministic parity fuzzing. Keep a failing case small and add it to the appropriate suite.
+
+---
+
+**Learning path:** [← Runtime Model](EN-Runtime-Model) · [Python FFI →](EN-Python-FFI)

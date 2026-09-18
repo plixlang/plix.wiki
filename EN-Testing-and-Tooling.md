@@ -22,3 +22,7 @@ cargo fmt --all -- --check
 cargo check --workspace --locked
 cargo test --workspace --locked
 ```
+
+---
+
+**Learning path:** [← Modules and Projects](EN-Modules-and-Projects) · [Architecture →](EN-Architecture)

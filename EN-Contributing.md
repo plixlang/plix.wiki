@@ -26,3 +26,7 @@ plix build example.px -o example
 ```
 
 For repository-level changes, also run the relevant Rust and shell test commands from `CONTRIBUTING.md`. Wiki changes should be small, reviewable commits with a descriptive message.
+
+---
+
+**Learning path:** [← FAQ](EN-FAQ)

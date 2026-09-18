@@ -12,3 +12,7 @@ Run `plix check file.px` first; it separates source diagnostics from runtime and
 | Python FFI error | Python/extension ABI or package unavailable | verify Python prerequisites and the FFI guide |
 
 Keep a minimal reproducer and test it with both `run` and `build`. Do not treat a compiler diagnostic as a runtime failure.
+
+---
+
+**Learning path:** [← Standard Library](EN-Standard-Library) · [Runtime Model →](EN-Runtime-Model)

@@ -7,3 +7,7 @@ func average(a: float, b: float) -> float {
     return (a + b) / 2.0;
 }
 ```
+
+---
+
+**Learning path:** [← توسعه کامپایلر](FA-توسعه-کامپایلر) · [پرسش‌های متداول →](FA-پرسش-های-متداول)

@@ -23,3 +23,7 @@ Do not infer a memory strategy from the surface syntax. Read the current memory 
 
 ### Does it work on Windows?
 The project documents Windows targets and provides Windows-oriented installation examples; verify the current target matrix in `docs/targets.md`.
+
+---
+
+**Learning path:** [← Python FFI](EN-Python-FFI) · [Contributing →](EN-Contributing)

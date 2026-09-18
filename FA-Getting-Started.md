@@ -25,3 +25,7 @@ plix build hello.px -o hello
 ```
 
 ابتدا از `run` برای بازخورد سریع استفاده کنید و سپس با `build` خروجی native بسازید.
+
+---
+
+**Learning path:** [← مرکز یادگیری](FA-Home) · [نصب →](FA-Installation)

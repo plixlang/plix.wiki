@@ -31,3 +31,7 @@ The repository's release battery performs this comparison automatically for exam
 ## Runtime responsibilities | مسئولیت runtime
 
 The embedded runtime provides tagged values, heap services, standard-library services, networking support, and optional Python FFI. Native code calls runtime symbols through the frozen ABI described in `ABI_CHANGELOG.md`.
+
+---
+
+**Learning path:** [← Error Guide](EN-Error-Guide) · [Compiler Development →](EN-Compiler-Development)

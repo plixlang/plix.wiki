@@ -48,3 +48,7 @@ Keep input parsing, transformation, and output in separate functions. This makes
 - Test the reduced case with both `run` and `build`.
 - If a borrow error appears, identify which call needs ownership and which only needs a borrow.
 - Do not use the native path as a substitute for checking: native compilation assumes the program passes the language checks.
+
+---
+
+**Learning path:** [← Architecture](EN-Architecture) · [Standard Library →](EN-Standard-Library)

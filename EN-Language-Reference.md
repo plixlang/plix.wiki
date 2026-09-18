@@ -25,3 +25,7 @@ for item in items { say(item); }
 `own` marks ownership-sensitive values; `&` borrows immutably; `&mut` borrows mutably. See [Types and Ownership](Types-and-Ownership).
 
 For grammar details, use the authoritative [grammar reference](https://github.com/plixlang/plix/blob/main/docs/grammar.md); this page is an index, not a replacement for it.
+
+---
+
+**Learning path:** [← Installation](EN-Installation) · [Types and Ownership →](EN-Types-and-Ownership)

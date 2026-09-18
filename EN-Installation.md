@@ -34,3 +34,7 @@ cargo build --release --locked
 Python is not required unless using the optional Python FFI. If a linker error occurs, install the platform's standard C build tools and retry.
 
 For platform-specific requirements, see the repository's [install guide](https://github.com/plixlang/plix/blob/main/docs/install.md).
+
+---
+
+**Learning path:** [← Getting Started](EN-Getting-Started) · [Language Reference →](EN-Language-Reference)

@@ -14,3 +14,7 @@ plix check app.px
 ```
 
 مستندات عمیق‌تر در [memory.md](https://github.com/plixlang/plix/blob/main/docs/memory.md) است.
+
+---
+
+**Learning path:** [← مرجع زبان](FA-مرجع-زبان) · [ساختارها و Traitها →](FA-ساختارها-و-Traitها)

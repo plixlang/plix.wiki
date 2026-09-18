@@ -25,3 +25,7 @@ for item in items {
 ```
 
 Plix از closure، آرایه، object، pattern matching، module، slicing و string interpolation نیز پشتیبانی می‌کند.
+
+---
+
+**Learning path:** [← نصب](FA-Installation) · [مرجع زبان →](FA-مرجع-زبان)

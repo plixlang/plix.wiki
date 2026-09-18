@@ -18,3 +18,7 @@ say(v.norm2());
 در این مدل، داده در `struct` تعریف می‌شود و رفتار با `impl` کنار آن قرار می‌گیرد. گیرنده‌های `&self` و `&mut self` به‌ترتیب borrowing خواندنی و تغییرپذیر را مشخص می‌کنند.
 
 Use traits when several types should provide the same behavior. Keep data ownership explicit at API boundaries.
+
+---
+
+**Learning path:** [← Types and Ownership](EN-Types-and-Ownership) · [Modules and Projects →](EN-Modules-and-Projects)

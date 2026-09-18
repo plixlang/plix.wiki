@@ -10,3 +10,7 @@ plix build app.px -o app
 ```
 
 در پروژه اصلی نیز از `cargo check --workspace --locked` و `cargo test --workspace --locked` استفاده می‌شود. تست‌های release خروجی interpreter و native را مقایسه می‌کنند.
+
+---
+
+**Learning path:** [← راهنمای خطا](FA-راهنمای-خطا) · [معماری →](FA-معماری)

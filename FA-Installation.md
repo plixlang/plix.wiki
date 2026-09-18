@@ -32,3 +32,7 @@ cargo build --release --locked
 ```
 
 Python فقط برای استفاده از Python FFI لازم است. جزئیات وابستگی‌های هر سیستم در [راهنمای نصب اصلی](https://github.com/plixlang/plix/blob/main/docs/install.md) آمده است.
+
+---
+
+**Learning path:** [← شروع کار](FA-Getting-Started) · [مبانی زبان →](FA-مبانی-زبان)

@@ -15,3 +15,7 @@ project/
 ```
 
 For repository-level conventions, see [tooling documentation](https://github.com/plixlang/plix/blob/main/docs/tooling.md).
+
+---
+
+**Learning path:** [← Structs, Traits, and Methods](EN-Structs-Traits-and-Methods) · [Testing and Tooling →](EN-Testing-and-Tooling)

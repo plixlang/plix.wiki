@@ -12,3 +12,7 @@ A structured path for learning Plix, from installation to compiler internals.
 8. [Cookbook](EN-Cookbook)
 
 > These pages target Plix v0.10.1 and may change before v1.0.0.
+
+---
+
+**Learning path:** [Getting Started →](EN-Getting-Started)

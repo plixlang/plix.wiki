@@ -12,3 +12,7 @@ The standard library is versioned with the language. Consult `docs/stdlib.md` fo
 | Math | numeric helpers |
 
 Every API entry should document its signature, return value, failure behavior, examples, and stability. Avoid treating undocumented runtime symbols as public API.
+
+---
+
+**Learning path:** [← Cookbook](EN-Cookbook) · [Error Guide →](EN-Error-Guide)
